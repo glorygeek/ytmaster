@@ -1,0 +1,9 @@
+{
+  "latest_version": "1.0.0",
+  "download_url": "https://github.com/glorygeek/ytmaster/releases/download/v1.0.0/YTMaster-v1.0.0.exe",
+  "notice": {
+    "id": 1,
+    "level": "info",
+    "message": "欢迎使用 YTMaster V1.0.0！如有问题请提交 Issue。"
+  }
+}
